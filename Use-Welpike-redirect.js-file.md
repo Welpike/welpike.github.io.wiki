@@ -32,6 +32,10 @@ _N.B : This is the source code of redirect.js._
 >}
 `
 
-4. Test
+4. Please enter this tag in the body of your page
+
+> `<p style="font-family:monospace;width: 100%;height: 100%;display: flex;align-items: center;justify-content: center;">Redirect powered by welpike.github.io</p>`
+
+5. Test
 
 > [https://welpike.github.io/docs-test.html](https://welpike.github.io/docs-test.html)
