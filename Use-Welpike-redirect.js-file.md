@@ -4,7 +4,7 @@
 > `<script src="https://welpike.github.io/cdn/redirect.js"></script>`
 
 2. create a `<script>` after the `<script>` include tag.
-
+`
 > <script> 
 > 
 >> let url = "https://welpike.github.io/docs.html"; // define the url  
@@ -12,11 +12,12 @@
 >> redirect(url, delay); // call function  
 > 
 > </script> 
-
+`
 3. How does it works ?  
 
 _N.B : This is the source code of redirect.js._
 
+`
 > // Welpike - welpike.github.io  
 > function redirect(url,delay){  
 >
@@ -29,6 +30,7 @@ _N.B : This is the source code of redirect.js._
 >>);
 >
 >}
+`
 
 4. Please enter this tag in the body of your page
 
